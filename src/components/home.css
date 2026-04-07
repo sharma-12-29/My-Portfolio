@@ -1,0 +1,81 @@
+.home{
+    /* background-color: rgb(62, 102, 195); */
+    height: 98vh;
+    
+}
+.images{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+        align-items: center;
+        justify-content: center;
+        padding-top: 100px;
+}
+/* Normal state */
+.images img {
+    transition: transform 0.4s ease-in-out; /* Ghumne ki speed control karta hai */
+    cursor: pointer;
+}
+
+/* Hover state */
+.images img:hover {
+    transform: rotate(360deg); /* 360 degree pura ghumayega */
+}
+ .home h2 {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 4rem;
+    font-weight: bold;
+    /* Gradient logic */
+    background: linear-gradient(to right, #818cf8, #a78bfa, #fbbf24); 
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent; /* Yeh safe side ke liye zaroori hai */
+}
+.home p{
+    color: rgba(255, 255, 255, 0.753);
+    text-align: center;
+    font-size: 1.5rem;
+    padding-top: 20px;
+}
+/* .button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+} */
+ .button{
+    border-radius: 4px;
+    background: linear-gradient(to right, #6366f1,#a855f7);
+    padding: 10px 20px;
+ }
+.buttons{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding-top: 20px;
+  
+}
+.buttons .btn:hover {
+    background: linear-gradient(to right, rgb(67, 56, 202), rgb(109, 40, 217));
+ box-shadow: 0 4px 25px rgba(168, 85, 247, 0.4); /* Thoda shadow bhi add kar diya */
+}
+
+#para{
+    font-size: 1.8rem;
+    /* color: rgba(255, 255, 255, 0.753); */
+        color: white;
+        text-align: center;
+  
+}
+#paras{
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.753);
+        text-align: center;
+}
